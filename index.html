@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Account - Voice Command AI</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f4f4f9;
+        }
+
+        .container {
+            background-color: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            width: 420px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #6a1b9a;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #444;
+            font-size: 15px;
+        }
+
+        input, textarea {
+            width: 90%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        textarea {
+            resize: none;
+        }
+
+        button {
+            background-color: #d32f2f;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #b71c1c;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Delete Your Account</h2>
+    <p>
+        You are requesting to permanently delete your
+        <strong>Voice Command AI</strong> account.
+        This action cannot be undone.
+    </p>
+
+    <form id="deleteForm" onsubmit="return handleDelete(event)">
+        <input type="text" id="name" placeholder="Enter your name" required>
+        <input type="email" id="email" placeholder="Enter your registered email" required>
+        <input type="password" id="password" placeholder="Enter your password" required>
+        <textarea id="reason" rows="3" placeholder="Reason for leaving (optional)"></textarea>
+        <button type="submit">Delete My Account</button>
+    </form>
+</div>
+
+<script>
+    function handleDelete(event) {
+        event.preventDefault();
+        document.body.innerHTML =
+            "<h1 style='text-align:center;margin-top:20%;font-family:Arial,sans-serif;color:#6a1b9a;'>"
+            + "Your account deletion request for Voice Command AI has been received.<br>"
+            + "Our team will process it within 24–48 hours."
+            + "</h1>";
+    }
+</script>
+
+</body>
+</html>
